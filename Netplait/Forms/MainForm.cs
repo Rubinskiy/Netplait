@@ -51,6 +51,12 @@ namespace Netplait
         {
             InitializeComponent();
 
+            toolStripButton10.Click += new EventHandler(delegate (Object o, EventArgs a)
+            {
+                using (Forms.PackageManager manager = new Forms.PackageManager())
+                    manager.ShowDialog(this);
+            });
+
             //TableView -> Toolstrip
             Custom.TableView dropDown = new Custom.TableView();
             dropDown.Opening += new CancelEventHandler(DropDown_Opening);
