@@ -270,8 +270,6 @@
             this.splitContainer3 = new System.Windows.Forms.SplitContainer();
             this.tabControl1 = new Netplait.Custom.NetTabControl();
             this.imgTabs = new System.Windows.Forms.ImageList(this.components);
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.btnClose = new System.Windows.Forms.Button();
             this.tabControl4 = new System.Windows.Forms.TabControl();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.Messages = new System.Windows.Forms.RichTextBox();
@@ -453,7 +451,6 @@
             this.splitContainer3.Panel1.SuspendLayout();
             this.splitContainer3.Panel2.SuspendLayout();
             this.splitContainer3.SuspendLayout();
-            this.panel4.SuspendLayout();
             this.tabControl4.SuspendLayout();
             this.tabPage2.SuspendLayout();
             this.tabPage7.SuspendLayout();
@@ -2241,7 +2238,6 @@
             this.splitContainer3.Panel1.BackColor = System.Drawing.SystemColors.Control;
             this.splitContainer3.Panel1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.splitContainer3.Panel1.Controls.Add(this.tabControl1);
-            this.splitContainer3.Panel1.Controls.Add(this.panel4);
             // 
             // splitContainer3.Panel2
             // 
@@ -2261,9 +2257,9 @@
             this.tabControl1.ItemSize = new System.Drawing.Size(0, 27);
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Name = "tabControl1";
-            this.tabControl1.Padding = new System.Drawing.Point(10, 6);
+            this.tabControl1.Padding = new System.Drawing.Point(20, 6);
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(820, 442);
+            this.tabControl1.Size = new System.Drawing.Size(844, 442);
             this.tabControl1.SizeMode = System.Windows.Forms.TabSizeMode.FillToRight;
             this.tabControl1.TabIndex = 0;
             this.tabControl1.SelectedIndexChanged += new System.EventHandler(this.tabControl1_SelectedIndexChanged);
@@ -2278,28 +2274,6 @@
             this.imgTabs.Images.SetKeyName(3, "page_css.png");
             this.imgTabs.Images.SetKeyName(4, "page_js.png");
             this.imgTabs.Images.SetKeyName(5, "page_white_text.png");
-            // 
-            // panel4
-            // 
-            this.panel4.BackColor = System.Drawing.SystemColors.Control;
-            this.panel4.Controls.Add(this.btnClose);
-            this.panel4.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel4.Location = new System.Drawing.Point(820, 0);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(24, 442);
-            this.panel4.TabIndex = 1;
-            // 
-            // btnClose
-            // 
-            this.btnClose.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnClose.FlatAppearance.BorderSize = 0;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Image = global::Netplait.Properties.Resources.cross;
-            this.btnClose.Location = new System.Drawing.Point(0, 0);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(24, 23);
-            this.btnClose.TabIndex = 0;
-            this.btnClose.UseVisualStyleBackColor = true;
             // 
             // tabControl4
             // 
@@ -3523,7 +3497,6 @@
             this.splitContainer3.Panel1.ResumeLayout(false);
             this.splitContainer3.Panel2.ResumeLayout(false);
             this.splitContainer3.ResumeLayout(false);
-            this.panel4.ResumeLayout(false);
             this.tabControl4.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);
             this.tabPage7.ResumeLayout(false);
@@ -3847,8 +3820,6 @@
         private System.Windows.Forms.ToolStripMenuItem hTMLFIleToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem cSSFileToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem javaScriptFileToolStripMenuItem;
-        private System.Windows.Forms.Panel panel4;
-        private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.ToolStripDropDownButton TabletoolStripButton;
         private System.Windows.Forms.ToolStripDropDownButton toolStripButton12;
         private System.Windows.Forms.ToolStripMenuItem textBoxToolStripMenuItem;
