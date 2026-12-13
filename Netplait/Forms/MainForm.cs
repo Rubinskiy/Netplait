@@ -227,7 +227,7 @@ namespace Netplait
                 }
             });
 
-            btnClose.Click += new EventHandler(delegate (Object o, EventArgs a)
+            tabControl1.CloseButtonClicked += new EventHandler(delegate (Object o, EventArgs a)
             {
                 if(tabControl1.TabPages.Count == 1)
                 {
@@ -451,7 +451,6 @@ namespace Netplait
             if (tabControl1.TabPages.Count == 0)
             {
                 //tabControl1.Visible = false;
-                btnClose.Enabled = false;
 
                 menuItem21.Enabled = false;
                 menuItem20.Enabled = false;
@@ -493,7 +492,6 @@ namespace Netplait
             if (tabControl1.TabPages.Count > 0 && tabControl1.SelectedTab.Text != "Start Page")
             {
                 //tabControl1.Visible = true;
-                btnClose.Enabled = true;
 
                 menuItem21.Enabled = true;
                 menuItem20.Enabled = true;
@@ -533,7 +531,6 @@ namespace Netplait
             else if (tabControl1.TabPages.Count > 0 && tabControl1.SelectedTab.Text == "Start Page")
             {
                 //tabControl1.Visible = true;
-                btnClose.Enabled = true;
 
                 menuItem21.Enabled = false;
                 menuItem20.Enabled = false;
